@@ -1,0 +1,6 @@
+{
+  "name": "ZIPTO - Local Food Delivery Platform",
+  "description": "Fast, local food delivery platform featuring an Android customer mobile app experience, full order tracking, cart customization, ratings, companion website, and Flutter architecture export.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
